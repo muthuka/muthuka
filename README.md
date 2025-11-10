@@ -21,8 +21,11 @@
 
 - mtiks
 - Abhav LLC
+- Doloc
+- Sendvite
 - Eva Handbags
-- Megdeliver
+- Magdeliver
+- iThottam
 - Fintap
 - [Clifty](https://clifty.io)
 - [Medikode](https://medikode.ai)
