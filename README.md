@@ -28,7 +28,9 @@
 - iThottam
 - Fintap
 - [Clifty](https://clifty.io)
-- [Medikode](https://medikode.ai)
+- [3rd Eye](https://3rdeye.clifty.io)
+- [Just Roadmpap](https://justroadmap.io)
+- [Hindu - Seekers Library](https://www.seekerslibrary.app/)
 
 ---
 
