@@ -29,7 +29,7 @@
 - Fintap
 - [Clifty](https://clifty.io)
 - [3rd Eye](https://3rdeye.clifty.io)
-- [Just Roadmpap](https://justroadmap.io)
+- [Just Roadmap](https://justroadmap.io)
 - [Hindu - Seekers Library](https://www.seekerslibrary.app/)
 
 ---
@@ -40,7 +40,11 @@
 
 ### **Contribution Graph**
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=muthuka&theme=github-light&hide_border=true" alt="Contribution Graph" width="800">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/contribution-graph-light.svg">
+  <img src="assets/contribution-graph-light.svg" alt="Contribution Graph" width="800">
+</picture>
 
 </div>
 
