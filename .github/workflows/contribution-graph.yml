@@ -1,0 +1,39 @@
+name: Update contribution graph
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate-contribution-graph.py"
+      - ".github/workflows/contribution-graph.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution graph SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CONTRIBUTION_USERNAME: muthuka
+        run: python3 scripts/generate-contribution-graph.py
+
+      - name: Commit updated graphs
+        run: |
+          git add assets/contribution-graph-light.svg assets/contribution-graph-dark.svg
+          if git diff --cached --quiet; then
+            echo "Contribution graphs are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contribution graph"
+          git push
